@@ -1,0 +1,6 @@
+Original prototype: app.py
+Size: 30,060 bytes
+Lines: 903
+SHA-256: 9c7bc5730e981b5b8b5b8b723ac7f9b436b2626a647e0b2b9f38de9378fd7ece
+
+This manifest records the source file inspected in the initial audit. The source file itself is retained in the bootstrap archive and must be added to this repository before the project can be built from a clean clone. Do not treat this hash record as a substitute for the source file.
