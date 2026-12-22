@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+*.duckdb
+*.db
+.DS_Store
+.pytest_cache/
+.coverage
+htmlcov/
